@@ -1,128 +1,167 @@
-<!-- ==================== SPLIT BENTO HERO ==================== -->
-<table width="100%">
-  <tr>
-    <td width="62%" valign="top">
-      <br/>
-      <h1>Prateek Deshbhandari</h1>
-      <p><b>Java &amp; Full-Stack Developer</b> · Information Science Engineering Graduate</p>
-      <p>Designing scalable backends, REST APIs, and full-stack web apps with <b>Java</b>, <b>Spring Boot</b>, and <b>React</b>.</p>
-      <br/>
-      <p>
-        <a href="https://prateekdeshbhandari.github.io/portfolio-/" target="_blank">
-          <img src="https://img.shields.io/badge/Portfolio-%E2%86%97-3FB950?style=flat-square&logo=vercel&logoColor=0D1117" alt="Live Portfolio" />
-        </a>
-        <a href="mailto:prateekdeshbhandari@gmail.com">
-          <img src="https://img.shields.io/badge/Email-Contact-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
-        </a>
-        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID/" target="_blank">
-          <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-        </a>
-        <a href="https://leetcode.com/u/Prateek_dd/" target="_blank">
-          <img src="https://img.shields.io/badge/LeetCode-Prateek__dd-161B22?style=flat-square&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
-        </a>
-        <a href="https://www.hackerrank.com/profile/prateekdeshbhan1" target="_blank">
-          <img src="https://img.shields.io/badge/HackerRank-Profile-161B22?style=flat-square&logo=hackerrank&logoColor=00EA64" alt="HackerRank" />
-        </a>
-      </p>
-    </td>
-    <td width="38%" valign="top">
-
-```yaml
-developer: Prateek Deshbhandari
-education: Information Science Eng. (Grad)
-role:      Java / Full-Stack Developer
-building:  Spring Boot Projects
-open_to:   Full-Time & Open Source
-contact:   prateekdeshbhandari@gmail.com
-```
-
-<p align="right">
-  <img src="https://img.shields.io/badge/STATUS-BUILDING_WITH_SPRING-3FB950?style=flat-square&labelColor=0D1117" alt="Status" />
-  <img src="https://komarev.com/ghpvc/?username=prateekdeshbhandari&style=flat-square&color=161B22&label=VIEWS" alt="Profile Views" />
-</p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ==================== SPRING BOOT BUILD CARDS (BENTO GRID) ==================== -->
-### 01 · What I'm Building
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <p><b>🟢 Spring Boot REST API Suite</b></p>
-      <p>Layered backend architecture featuring controllers, services, repositories, validation, exception handling, and CRUD endpoints.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/Hibernate-161B22?style=flat-square&logo=hibernate&logoColor=BCAE79" alt="Hibernate" />
-        <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>⚡ Full-Stack Spring + React Apps</b></p>
-      <p>Production-style web applications pairing responsive React frontends with Spring Boot REST APIs and MySQL / MongoDB persistence.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/REST_API-3FB950?style=flat-square" alt="REST API" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ==================== TECH STACK (EDITORIAL PILL ROWS) ==================== -->
-### 02 · Engineering Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Backend** | ![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F) ![Hibernate](https://img.shields.io/badge/Hibernate-0D1117?style=flat-square&logo=hibernate&logoColor=BCAE79) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css&logoColor=1572B6) |
-| **Data** | ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1) ![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=47A248) |
-| **Workflow** | ![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FFFFFF) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=flat-square&logo=intellijidea&logoColor=FFFFFF) ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logoColor=007ACC) |
-
-<br/>
-
-<!-- ==================== INTERACTIVE COLLABORATION ACCORDION ==================== -->
-<details>
-  <summary><b>03 · Open to Collaborate &nbsp;↗</b></summary>
-  <br/>
-  <ul>
-    <li><b>Java &amp; Spring Boot Projects</b> — Backend services, microservices, and API design</li>
-    <li><b>Full-Stack Web Applications</b> — Spring Boot + React end-to-end builds</li>
-    <li><b>Open Source Contributions</b> — Bug fixes, documentation, and feature PRs</li>
-  </ul>
-</details>
-
-<br/>
-
-<!-- ==================== BENTO ANALYTICS ==================== -->
-### 04 · Activity & Metrics
-
+<!-- ==================== HERO HEADER ==================== -->
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=prateekdeshbhandari&bg_color=0d1117&color=3fb950&line=3fb950&point=e6edf3&area=true&area_color=238636&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:58A6FF&height=175&section=header&text=Prateek%20Deshbhandari&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Developer%20%7C%20Spring%20Boot%20%7C%20Full%20Stack%20Developer&descSize=16&descAlignY=60&animation=fadeIn" alt="Prateek Deshbhandari Banner" />
 </div>
 
+<!-- ==================== TYPING INTRO ==================== -->
+<div align="center">
+  <a href="https://prateekdeshbhandari.github.io/portfolio-/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Information+Science+Engineering+Graduate;Currently+Building+Spring+Boot+Projects;Java+%7C+REST+APIs+%7C+Full-Stack+Web+Apps;Code.+Learn.+Build.+Repeat." alt="Typing SVG" />
+  </a>
+</div>
+
+<!-- ==================== QUICK LINKS BAR ==================== -->
+<p align="center">
+  <a href="https://prateekdeshbhandari.github.io/portfolio-/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-Visit-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:prateekdeshbhandari@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Hire_%2F_Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Prateek_dd/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Prateek__dd-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/prateekdeshbhan1" target="_blank">
+    <img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+  </a>
+</p>
+
+<br/>
+
+<!-- ==================== DEVELOPER PROFILE CARD ==================== -->
+## 👨‍💻 Profile Snapshot
+
+```java
+public class PrateekDeshbhandari {
+    String role      = "Java Developer | Full Stack Developer";
+    String degree    = "Information Science Engineering Graduate";
+    String building  = "Real-world Spring Boot & Full-Stack Projects";
+    String focus[]   = { "Spring Boot", "REST APIs", "Backend Architecture", "React" };
+    String email     = "prateekdeshbhandari@gmail.com";
+    String motto     = "Code, Learn, Build, Repeat.";
+}
+```
+
+- 🎓 **Information Science Engineering Graduate** focused on building scalable, clean, and efficient applications.
+- ⚙️ Building hands-on backend and full-stack projects using **Java, Spring Boot, Hibernate, React, MySQL, and MongoDB**.
+- 🌐 Portfolio: **[prateekdeshbhandari.github.io/portfolio-](https://prateekdeshbhandari.github.io/portfolio-/)**
+- 📫 Email: **[prateekdeshbhandari@gmail.com](mailto:prateekdeshbhandari@gmail.com)**
+
+---
+
+<!-- ==================== CURRENTLY BUILDING (PROJECTS) ==================== -->
+## 🚧 Currently Building
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="28%">Project Focus</th>
+      <th align="left" width="38%">What I'm Building</th>
+      <th align="left" width="18%">Stack</th>
+      <th align="center" width="16%">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Spring Boot REST APIs</b></td>
+      <td>Scalable backend services with clean layered architecture &amp; CRUD APIs</td>
+      <td><code>Java</code> <code>Spring Boot</code> <code>Hibernate</code></td>
+      <td align="center"><img src="https://img.shields.io/badge/In_Progress-58A6FF?style=flat-square" alt="In Progress" /></td>
+    </tr>
+    <tr>
+      <td><b>Full-Stack Web Apps</b></td>
+      <td>End-to-end applications connecting Spring Boot backends with React UIs</td>
+      <td><code>Spring Boot</code> <code>React</code> <code>REST</code></td>
+      <td align="center"><img src="https://img.shields.io/badge/Building-2EA043?style=flat-square" alt="Building" /></td>
+    </tr>
+    <tr>
+      <td><b>Database-Driven Systems</b></td>
+      <td>Relational &amp; NoSQL data modeling, queries, and API integration</td>
+      <td><code>MySQL</code> <code>MongoDB</code></td>
+      <td align="center"><img src="https://img.shields.io/badge/Active-F59E0B?style=flat-square" alt="Active" /></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+## 🛠️ Tech Stack
+
 <table width="100%">
   <tr>
-    <td width="60%" align="center">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=prateekdeshbhandari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=E6EDF3&rank_icon=github" alt="GitHub Stats" />
+    <td width="50%" valign="top">
+      <b>Languages &amp; Backend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=java,spring,hibernate,js&theme=dark" alt="Languages and Backend" />
     </td>
-    <td width="40%" align="center">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prateekdeshbhandari&layout=donut&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=E6EDF3" alt="Top Languages Donut" />
+    <td width="50%" valign="top">
+      <b>Frontend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Databases</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Databases" />
+    </td>
+    <td width="50%" valign="top">
+      <b>Tools &amp; IDEs</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,idea,vscode&theme=dark" alt="Tools and IDEs" />
     </td>
   </tr>
 </table>
 
+---
+
+<!-- ==================== COLLABORATION ==================== -->
+## 🚀 Open to Collaborate On
+
+<p>
+  <img src="https://img.shields.io/badge/Java_Projects-0D1117?style=for-the-badge&logo=openjdk&logoColor=58A6FF" alt="Java Projects" />
+  <img src="https://img.shields.io/badge/Spring_Boot_Apps-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot Apps" />
+  <img src="https://img.shields.io/badge/Backend_Development-0D1117?style=for-the-badge&logo=serverfault&logoColor=58A6FF" alt="Backend Development" />
+  <img src="https://img.shields.io/badge/Full_Stack_Web_Apps-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Full Stack Web Apps" />
+  <img src="https://img.shields.io/badge/Open_Source-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Open Source" />
+</p>
+
+---
+
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+## 📊 GitHub Analytics
+
 <div align="center">
-  <img width="68%" src="https://streak-stats.demolab.com?user=prateekdeshbhandari&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=prateekdeshbhandari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=58A6FF&title_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" /> <img width="48%" src="https://streak-stats.demolab.com?user=prateekdeshbhandari&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prateekdeshbhandari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
 </div>
 
 ---
 
+<!-- ==================== CONNECT FOOTER ==================== -->
+## 🌐 Connect With Me
+
 <p align="center">
-  <sub><code>"Code, Learn, Build, Repeat."</code> &nbsp;·&nbsp; <a href="https://prateekdeshbhandari.github.io/portfolio-/">prateekdeshbhandari.github.io/portfolio-</a> &nbsp;·&nbsp; <a href="mailto:prateekdeshbhandari@gmail.com">prateekdeshbhandari@gmail.com</a></sub>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="44" height="44" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Prateek_dd/" target="_blank">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="44" height="44" alt="LeetCode" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/profile/prateekdeshbhan1" target="_blank">
+    <img src="https://cdn.simpleicons.org/hackerrank/00EA64" width="44" height="44" alt="HackerRank" />
+  </a>
 </p>
+
+<div align="center">
+  <h3>⚡ <i>"Code, Learn, Build, Repeat."</i></h3>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:58A6FF&height=95&section=footer" alt="Footer Banner" />
+</div>
