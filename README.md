@@ -1,4 +1,3 @@
-
 # 👋 Hi, I'm Prateek Deshbhandari
 
 ### 💻 Java Full Stack Developer | Software Developer
@@ -17,21 +16,23 @@
 
 🔗 [Visit My Portfolio](https://prateekdeshbhandari.github.io/portfolio-/)
 
-📧 **Email:** prateekdeshbhandari@gmail.com
+📧 **Email:** [prateekdeshbhandari@gmail.com](mailto:prateekdeshbhandari@gmail.com)
 
 ---
 
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/prateek-deshbhandari/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
+  <a href="https://www.linkedin.com/in/prateek-deshbhandari/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/Prateek_dd/">
-    <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="45" />
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Prateek_dd/" target="_blank">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="45" alt="LeetCode" />
   </a>
-  <a href="https://www.hackerrank.com/profile/prateekdeshbhan1">
-    <img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="45" />
+  &nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/profile/prateekdeshbhan1" target="_blank">
+    <img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="45" alt="HackerRank" />
   </a>
 </p>
 
@@ -41,27 +42,27 @@
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js" />
+  <img src="https://skillicons.dev/icons?i=java,js" alt="Java, JavaScript" />
 </p>
 
 ### Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate" alt="Spring, Hibernate" />
 </p>
 
 ### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" alt="HTML, CSS, Bootstrap, React" />
 </p>
 
 ### Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="MySQL, PostgreSQL, MongoDB" />
 </p>
 
 ### Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse" alt="Git, GitHub, VS Code, IntelliJ IDEA, Eclipse" />
 </p>
 
 ---
@@ -89,12 +90,11 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=prateekdeshbhandari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=prateekdeshbhandari&theme=tokyonight&hide_border=true&background=0D1117" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=prateekdeshbhandari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" /> <img width="48%" src="https://streak-stats.demolab.com?user=prateekdeshbhandari&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prateekdeshbhandari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prateekdeshbhandari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </p>
 
 ---
